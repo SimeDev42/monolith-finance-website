@@ -1,0 +1,16 @@
+{
+  "name": "Monolith — Private Personal Finance",
+  "short_name": "Monolith",
+  "description": "Track your net worth, cash flow, and documents privately on your own hardware.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06070a",
+  "theme_color": "#06070a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
